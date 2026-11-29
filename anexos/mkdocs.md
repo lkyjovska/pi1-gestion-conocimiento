@@ -2,7 +2,7 @@
 title: Anexo B: Guía de MKDocs
 description: 
 published: true
-date: 2026-11-29T19:34:49.133Z
+date: 2026-11-29T19:36:07.268Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-29T19:34:49.133Z
@@ -16,13 +16,13 @@ dateCreated: 2026-11-29T19:34:49.133Z
 {.is-info}
 
 ## 🧩 Cómo funciona
-
 ```mermaid
 graph LR
-    A[Archivos .md en docs/] --> B[mkdocs build]
+    A[Archivos Markdown] --> B[mkdocs build]
     B --> C[Sitio web HTML]
     C --> D[GitHub Pages]
 ```
+
 
 ## 📁 Estructura del proyecto
 
