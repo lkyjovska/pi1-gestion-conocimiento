@@ -2,7 +2,7 @@
 title: Gestión del conocimiento en el aula: PI1
 description: Comparativa de herramientas, despliegue de BookStack y Wiki.js, y guías de apoyo
 published: true
-date: 2026-11-29T19:24:42.959Z
+date: 2026-12-17T20:31:55.932Z
 tags: 
 editor: markdown
 dateCreated: 2026-11-29T19:06:06.397Z
