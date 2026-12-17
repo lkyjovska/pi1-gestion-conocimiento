@@ -1,4 +1,14 @@
 ---
+title: Comparativa ampliada de herramientas
+description: 
+published: true
+date: 2026-12-17T20:32:00.909Z
+tags: 
+editor: markdown
+dateCreated: 2026-12-12T23:58:19.211Z
+---
+
+---
 title: Comparativa ampliada: ocho herramientas
 description: Matriz de decisión con Trilium y GitBook
 published: true
